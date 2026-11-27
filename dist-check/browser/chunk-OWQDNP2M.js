@@ -1,0 +1,1 @@
+import{Pb as i,Qb as c,T as o,da as n}from"./chunk-ZMGF5V3M.js";var e="Portaria \u2014 Gest\xE3o de condom\xEDnio";function u(t){let s=o(c),m=o(n);if(!t){document.title=e;return}s.selectTranslate(t).pipe(i(m)).subscribe(r=>{document.title=r?`${r} \xB7 ${e}`:e})}function d(t){document.title=t?`${t} \xB7 ${e}`:e}export{u as a,d as b};

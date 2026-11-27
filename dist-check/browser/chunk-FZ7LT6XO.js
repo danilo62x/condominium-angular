@@ -1,0 +1,1 @@
+import{Qb as c,T as n}from"./chunk-ZMGF5V3M.js";function l(t,e,r){let o="other";try{o=new Intl.PluralRules(r).select(e)}catch{o=e===1?"one":"other"}return`${t}_${o==="one"?"one":"other"}`}function i(){let t=n(c);return(e,r)=>l(e,r,t.getActiveLang())}export{l as a,i as b};

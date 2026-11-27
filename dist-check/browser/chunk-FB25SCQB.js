@@ -1,0 +1,1 @@
+import{Pb as s,Qb as a,T as i,la as o}from"./chunk-ZMGF5V3M.js";function l(){let e=i(a),t=o(e.getActiveLang(),{equal:()=>!1});return e.langChanges$.pipe(s()).subscribe(n=>t.set(n)),e.events$.pipe(s()).subscribe(n=>{n.type==="translationLoadSuccess"&&t.set(e.getActiveLang())}),t}export{l as a};
